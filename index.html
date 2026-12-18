@@ -144,7 +144,7 @@ function render() {
     const icon = src ? `<img src="${src}" alt="">` : safe(String(server.name || "?").slice(0,1).toUpperCase());
     const ip = server.ip ? `<button class="mini-link copy-ip" data-ip="${safe(server.ip)}">IP: ${safe(server.ip)} · копировать</button>` : "";
     const site = server.site ? `<a class="mini-link" href="${safe(server.site)}" target="_blank" rel="noopener">Сайт сервера ↗</a>` : "";
-    return `<section class="server-block"><div class="server-heading"><span class="server-icon">${icon}</span><div><h2>${safe(server.name)}</h2><p>${safe(server.description || server.ip || "Рейтинг игроков сервера")}</p></div><div class="server-meta">${ip}${site}</div></div>${groupBlocks || `<div class="empty">Для этого сервера пока нет игроков. Добавьте игроков в players.json.</div>`}</section>`;
+    return `<section class="server-block"><div class="server-heading"><span class="server-icon">${icon}</span><div><h2>${safe(server.name)}</h2><p>${safe(server.description || server.ip || "Рейтинг игроков сервера")}</p></div><div class="server-meta">${ip}${site}</div></div>${groupBlocks || `<div class="empty">Для этого сервера пока нет игроков. Но не переживайте, скоро они появятся.</div>`}</section>`;
   }).join("");
   $("#results").innerHTML = blocks || `<div class="empty">Ничего не найдено. Проверьте фильтры или добавьте серверы в servers.json.</div>`;
   $("#resultSummary").textContent = `${visibleServers.length} ${visibleServers.length===1?"сервер":"серверов"} · ${totalPlayers} игроков в отображаемых рейтингах`;
