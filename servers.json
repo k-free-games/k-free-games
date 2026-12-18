@@ -1,0 +1,35 @@
+[
+  {
+    "id": "hypemc",
+    "name": "HypeMC",
+    "description": "Крупный сервер с кастомными режимами. Отдельные рейтинги игроков по категориям.",
+    "ip": "mc.hypemc.pro",
+    "site": "https://hypemc.pro",
+    "img": "",
+    "tags": [
+      "Minecraft",
+      "PvP",
+      "Кланы"
+    ]
+  },
+  {
+    "id": "server-2",
+    "name": "Второй сервер",
+    "description": "Замените название, описание и адрес на данные своего сервера.",
+    "ip": "play.example.com",
+    "site": "https://example.com",
+    "img": "",
+    "tags": [
+      "Выживание"
+    ]
+  },
+  {
+    "id": "server-3",
+    "name": "Третий сервер",
+    "description": "Добавьте информацию о третьем сервере.",
+    "ip": "",
+    "site": "",
+    "img": "",
+    "tags": []
+  }
+]
