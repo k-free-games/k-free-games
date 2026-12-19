@@ -100,8 +100,19 @@ function serverPlayers(serverName, groupName) {
 function getVisibleServers() {
   return selectedServer === "all" ? servers : servers.filter(s => s.name === selectedServer);
 }
+// Built-in categories: always visible, even when a category has no players.
+const BUILT_IN_CATEGORIES = [
+  "Builders",
+  "Clans",
+  "Streamers",
+  "Helpful Players",
+  "Server Legends",
+  "Top Auctioneers",
+  "Top Kit Creators",
+  "Top PvP Players"
+];
 function getGroups() {
-  return [...new Set(players.map(p => String(p.group || "").trim()).filter(Boolean))].sort((a,b) => a.localeCompare(b, "ru"));
+  return BUILT_IN_CATEGORIES;
 }
 function renderFilters() {
   $("#serverSelect").innerHTML = '<option value="all">Все серверы</option>' +
